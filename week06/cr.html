@@ -8,13 +8,13 @@
     <title>Your Portfolio</title>
     <script src="config.js" defer></script>
     <script type="module" defer>
-        // NOTICE HOW WE UPGRADED FROM 10.7.2 to 10.8.1 = security updates sometimes
+        // NOTICE HOW WE UPGRADED FROM 10.7.2 to 10.9.0 = security updates sometimes
         // CRUD = Create, Read, Update, Delete
         // This page allows ONLY CR = Create and Read
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-app.js";
-        // import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-analytics.js";
-        import { getFirestore, collection, addDoc, getDocs } from 'https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js';
-        import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js';
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-app.js";
+        // import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-analytics.js";
+        import { getFirestore, collection, addDoc, getDocs } from 'https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js';
+        import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/10.9.0/firebase-auth.js';
 
         // Initialize Firebase
         const app = initializeApp(firebaseConfig);
